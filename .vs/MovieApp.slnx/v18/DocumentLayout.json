@@ -1,0 +1,88 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adala\\source\\repos\\MovieApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AB5AC9D3-37EC-4CBF-B0CB-B5C01FB9FCCC}|MovieApp.DAL\\MovieApp.DAL.csproj|c:\\users\\adala\\source\\repos\\movieapp\\movieapp.dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB5AC9D3-37EC-4CBF-B0CB-B5C01FB9FCCC}|MovieApp.DAL\\MovieApp.DAL.csproj|solutionrelative:movieapp.dal\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA03D8F8-2CA1-4EA4-848B-A25C10F0061C}|MovieApp.BLL\\MovieApp.BLL.csproj|c:\\users\\adala\\source\\repos\\movieapp\\movieapp.bll\\movieapp.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{AA03D8F8-2CA1-4EA4-848B-A25C10F0061C}|MovieApp.BLL\\MovieApp.BLL.csproj|solutionrelative:movieapp.bll\\movieapp.bll.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA03D8F8-2CA1-4EA4-848B-A25C10F0061C}|MovieApp.BLL\\MovieApp.BLL.csproj|c:\\users\\adala\\source\\repos\\movieapp\\movieapp.bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA03D8F8-2CA1-4EA4-848B-A25C10F0061C}|MovieApp.BLL\\MovieApp.BLL.csproj|solutionrelative:movieapp.bll\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{483A5BF5-CABF-4400-958C-885CD8018170}|MovieApp.PL\\MovieApp.PL.csproj|c:\\users\\adala\\source\\repos\\movieapp\\movieapp.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{483A5BF5-CABF-4400-958C-885CD8018170}|MovieApp.PL\\MovieApp.PL.csproj|solutionrelative:movieapp.pl\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\adala\\source\\repos\\MovieApp\\MovieApp.DAL\\Class1.cs",
+              "RelativeDocumentMoniker": "MovieApp.DAL\\Class1.cs",
+              "ToolTip": "C:\\Users\\adala\\source\\repos\\MovieApp\\MovieApp.DAL\\Class1.cs",
+              "RelativeToolTip": "MovieApp.DAL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T10:31:26.631Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MovieApp.BLL",
+              "DocumentMoniker": "C:\\Users\\adala\\source\\repos\\MovieApp\\MovieApp.BLL\\MovieApp.BLL.csproj",
+              "RelativeDocumentMoniker": "MovieApp.BLL\\MovieApp.BLL.csproj",
+              "ToolTip": "C:\\Users\\adala\\source\\repos\\MovieApp\\MovieApp.BLL\\MovieApp.BLL.csproj",
+              "RelativeToolTip": "MovieApp.BLL\\MovieApp.BLL.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-17T10:30:58.145Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\adala\\source\\repos\\MovieApp\\MovieApp.BLL\\Class1.cs",
+              "RelativeDocumentMoniker": "MovieApp.BLL\\Class1.cs",
+              "ToolTip": "C:\\Users\\adala\\source\\repos\\MovieApp\\MovieApp.BLL\\Class1.cs",
+              "RelativeToolTip": "MovieApp.BLL\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T10:30:53.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\adala\\source\\repos\\MovieApp\\MovieApp.PL\\Program.cs",
+              "RelativeDocumentMoniker": "MovieApp.PL\\Program.cs",
+              "ToolTip": "C:\\Users\\adala\\source\\repos\\MovieApp\\MovieApp.PL\\Program.cs",
+              "RelativeToolTip": "MovieApp.PL\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T10:24:09.532Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
